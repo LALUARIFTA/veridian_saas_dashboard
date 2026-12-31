@@ -1,5 +1,7 @@
 # Veridian SaaS Dashboard
 
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+
 Template frontend untuk operasional properti: kelola agen, lihat antrean persetujuan, buat work order, dan coba pipeline leasing dengan data contoh.
 
 **[Buka demo publik](https://laluarifta.github.io/veridian_saas_dashboard/)** · Tidak perlu akun atau API key.
